@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Alongamento nos pés",
+    "description": "Alongamento resistente, natural e elegante. Inclui cutilagem russa e decorações. Durabilidade de até 30 dias, com manutenção a cada 25 dias.",
+    "image": "/catalog/pes.jpg",
+    "variants": [
+      {
+        "id": 1,
+        "name": "Aplicação",
+        "price": 15000,
+        "minutes": 180,
+        "min_minutes": 180
+      },
+      {
+        "id": 2,
+        "name": "Manutenção",
+        "price": 12000,
+        "minutes": 180,
+        "min_minutes": 180,
+        "maintenance": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Alongamento Molde F1",
+    "description": "Alongamento resistente, prático e moderno. Inclui cutilagem russa e decorações. Durabilidade de até 30 dias, com manutenção a cada 25 dias.",
+    "image": "/catalog/molde-f1.jpg",
+    "variants": [
+      {
+        "id": 3,
+        "name": "Aplicação",
+        "price": 15000,
+        "minutes": 180,
+        "min_minutes": 180
+      },
+      {
+        "id": 4,
+        "name": "Manutenção",
+        "price": 12000,
+        "minutes": 180,
+        "min_minutes": 180,
+        "maintenance": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Design de sobrancelhas",
+    "description": "Design personalizado para realçar a beleza natural e valorizar a expressão do olhar.",
+    "image": "/catalog/sobrancelhas.jpg",
+    "variants": [
+      {
+        "id": 5,
+        "name": "Com henna",
+        "price": 5000,
+        "minutes": 60,
+        "min_minutes": 60
+      },
+      {
+        "id": 6,
+        "name": "Sem henna",
+        "price": 4000,
+        "minutes": 60,
+        "min_minutes": 60
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Banho de gel",
+    "description": "Reforço que fortalece as unhas naturais e aumenta a durabilidade. Inclui cutilagem russa e decorações. Durabilidade de 25 a 30 dias.",
+    "image": "/catalog/banho-gel.jpg",
+    "variants": [
+      {
+        "id": 7,
+        "name": "Sessão",
+        "price": 10000,
+        "minutes": 150,
+        "min_minutes": 150
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Blindagem",
+    "description": "Proteção extra contra lascas e quebras. Inclui cutilagem russa e decorações. Durabilidade de 15 a 20 dias.",
+    "image": "/catalog/blindagem.jpg",
+    "variants": [
+      {
+        "id": 8,
+        "name": "Sessão",
+        "price": 10000,
+        "minutes": 120,
+        "min_minutes": 90
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Manicure e pedicure",
+    "description": "Acabamento intenso e brilhoso. Inclui cutilagem russa e decorações. Durabilidade de 7 a 10 dias.",
+    "image": "/catalog/manicure-pedicure.jpg",
+    "variants": [
+      {
+        "id": 9,
+        "name": "Sessão",
+        "price": 7000,
+        "minutes": 120,
+        "min_minutes": 90
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Esmaltação em gel",
+    "description": "Acabamento intenso que resiste a descascamento. Inclui cutilagem russa e decorações. Durabilidade de 15 a 20 dias.",
+    "image": "/catalog/esmaltacao-gel.jpg",
+    "variants": [
+      {
+        "id": 10,
+        "name": "Sessão",
+        "price": 6000,
+        "minutes": 120,
+        "min_minutes": 90
+      }
+    ]
+  }
+]
