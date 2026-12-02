@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import './style.css';
+import './studio.css';
+import './halo-card.css';
 
 export const metadata: Metadata = {
   title: 'Studio Ana Luz Beauty | Nail Designer',

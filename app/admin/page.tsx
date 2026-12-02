@@ -49,7 +49,16 @@ function CourseDateForm({course,item}: {course:number;item?:DateItem}) {
 export default async function Admin({searchParams}: {searchParams:Promise<{mensagem?:string;data?:string;status?:string;tipo?:string}>}) {
   const query = await searchParams;
   const db = await administrator();
-  if (!db) return <main className="shell admin login"><a href="/">Voltar ao site</a><h1>Painel</h1>{query.mensagem && <p className="notice" role="status">{query.mensagem}</p>}<form action={login} className="form-box"><label>E-mail<input name="email" type="email" autoComplete="username" required/></label><label>Senha<input name="password" type="password" autoComplete="current-password" required/></label><button className="button">Entrar</button></form></main>;
+  if (!db) return <main className="shell admin login">
+    <div className="admin-masthead"><a className="brand" href="/">Studio Ana Luz <span>BEAUTY</span></a><a href="/">Voltar ao site</a></div>
+    <div className="login-layout">
+      <div><h1>Painel do estúdio</h1>
+        {query.mensagem && <p className="notice" role="status">{query.mensagem}</p>}
+        <form action={login} className="form-box"><label>E-mail<input name="email" type="email" autoComplete="username" required/></label><label>Senha<input name="password" type="password" autoComplete="current-password" required/></label><button className="button">Entrar</button></form>
+      </div>
+      <img src="/campaign/borgonha.webp" alt="" className="login-photo"/>
+    </div>
+  </main>;
   const selectedDate = query.data && /^\d{4}-\d{2}-\d{2}$/.test(query.data) && Number.isFinite(Date.parse(query.data)) ? query.data : '';
   let bookingQuery = db.from('bookings').select('*').order('starts').limit(250);
   if (selectedDate) {
@@ -67,7 +76,7 @@ export default async function Admin({searchParams}: {searchParams:Promise<{mensa
   const [bookings,hours,blocks,services,courses,dates,config] = results.map(r=>r.data);
   const settings = config ?? {};
   return <main className="shell admin">
-    <div className="nav"><a href="/">Ver site</a><form action={logout}><button className="button outline small">Sair</button></form></div>
+    <div className="admin-masthead"><a className="brand" href="/" aria-label="Ver site do Studio Ana Luz Beauty">Studio Ana Luz <span>BEAUTY</span></a><form action={logout}><button className="button outline small">Sair</button></form></div>
     <h1>Painel do estúdio</h1>
     <nav className="nav" aria-label="Seções do painel">{sections.map(([id,name])=><a href={'#'+id} key={id}>{name}</a>)}</nav>
     {query.mensagem && <p className="notice" role="status">{query.mensagem}</p>}
